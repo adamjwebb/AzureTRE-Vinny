@@ -48,8 +48,8 @@ setup(
         "pygments==2.16.1",
         "PyJWT==2.8.0",
         "azure-cli-core==2.50.0",
-        "azure-identity==1.14.1",
-        "aiohttp==3.9.0"
+        "azure-identity==1.16.1",
+        "aiohttp==3.13.3"
     ],
 
     namespace_packages=[],
